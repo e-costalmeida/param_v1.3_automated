@@ -4,7 +4,7 @@
 
 ### Automating stellar parameter estimation through web scraping and Selenium.
 
-<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWFzampsd2I5YmhjOWw5dDh2cXRsZzczb2w4cXZqN2xrZnJsNGZmZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/lzz3B3xLZluuY/giphy.gif" width="320" alt="Astronomical themed animation">
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbDQydzk3bTZ5cTF1OWxoeGliaWUybzVpZzJ1ODFtamc1NGh4enIzOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5Ch2Z4c4FfFw4/giphy.gif" width="280" alt="Astronomical themed animation">
 
 <br>
 
